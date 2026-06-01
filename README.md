@@ -101,17 +101,3 @@ GET /health            Health check
 ```
 
 ---
-
-## Assumptions & Tradeoffs
-
-**SQLite over PostgreSQL** — This is a personal tool. SQLite is zero-config and file-based. I'd switch to Postgres if I ever make this multi-tenant or deploy at scale.
-
-**No drag-and-drop** — I deliberately skipped DnD (even though I installed `@dnd-kit`). Moving tasks via the context menu is faster when you're on a laptop. I'd add DnD for a team-facing version.
-
-**JWT stored in localStorage** — Not ideal for high-security apps, but fine for a personal tool. HttpOnly cookies would be the production choice.
-
-**No pagination** — I don't expect to have thousands of tasks. If I did, I'd add `limit/offset` to the GET /tasks endpoint.
-
-**7-day JWT expiry** — Long enough to not be annoying, short enough to eventually expire.
-
-**CORS set to `*`** — Acceptable for personal use; would be locked to specific origins in production.

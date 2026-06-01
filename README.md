@@ -1,4 +1,4 @@
-# ✦ Taskly — My Personal Task Manager
+# Taskly - My Personal Task Manager
 
 A task board I built to manage my day-to-day work which include job applications, side projects, learning goals, and daily todos. It's intentionally simple: three stages, priority flags, and clean UI that doesn't get in my way.
 
